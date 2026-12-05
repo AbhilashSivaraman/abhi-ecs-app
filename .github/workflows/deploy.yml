@@ -43,7 +43,7 @@ jobs:
           docker images | grep my-app-repo | grep frontend-latest # Verify image
           echo "Frontend image packaged"
 
-      # Package backend image
+      # Package backend image and more
       - name: Package backend image
         run: |
           docker build -t ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.us-east-1.amazonaws.com/my-app-repo:backend-latest backend
